@@ -89,5 +89,3 @@ Ejecuta las pruebas de algoritmos con la biblioteca estándar:
 python -m unittest discover -s tests
 ```
 
-Las pruebas manuales de interfaz y los detalles de instalación están en
-[`docs/manual_usuario.md`](docs/manual_usuario.md).
